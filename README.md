@@ -1,13 +1,9 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/qshiyy/qshiyy/main/banner.png" alt="qshiyy banner" width="100%" />
-</p>
 
-# qshiyy
+![qshiyy banner](./banner.png)
 
 *Somewhere between code and art.*
 
-I'm Tobias, a student from the Czech Republic
-exploring game and software development.
+I'm Tobias, a student from the Czech Republic exploring game and software development.
 
 ### About me
 
@@ -18,13 +14,11 @@ exploring game and software development.
 
 ### Current focus
 
-Developing my own games, improving my skills
-and turning ideas into something playable.
+Developing my own games, improving my skills and turning ideas into something playable.
 
 ### My goal
 
-Create a game worth remembering
-and release it on Steam.
+Create a game worth remembering and release it on Steam.
 
 ---
 
