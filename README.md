@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/qshiyy/qshiyy/main/banner.png" alt="qshiyy banner" width="100%" />
+</p>
 
 # qshiyy
 
