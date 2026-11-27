@@ -1,5 +1,5 @@
 
-# qshiyy.
+# qshiyy
 
 *Somewhere between code and art.*
 
